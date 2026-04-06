@@ -9,14 +9,6 @@ Arquivos principais:
 - `products.js` — lógica JavaScript
 - `img/` — imagens do projeto
 
-Como usar:
 
-1. Abra `index.html` no navegador.
-2. Edite `style.css` e `products.js` conforme necessário.
-
-Observações:
-
-- Confirme o nome do arquivo HTML (`index.html`).
-
-Autor: Você
+Autor: DouglasVocê
 Projeto: Projeto DG Burguer
